@@ -317,7 +317,7 @@ export default function Schedule() {
                 </div>
               </div>
               <p className="weight-note">
-                <Sparkles size={14} /> Final weight is confirmed by the agent on a certified scale
+                <Sparkles size={14} /> Final weight is confirmed by the agent on a digital scale
                 at pickup.
               </p>
             </>

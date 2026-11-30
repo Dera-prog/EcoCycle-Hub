@@ -21,7 +21,7 @@ const pricingFaqs = [
   },
   {
     q: 'Who pays the platform commission?',
-    a: 'Recycling companies pay a 2–5% commission per verified collection, depending on volume. This funds platform operations, driver app support, and reporting.',
+    a: 'Recycling companies pay a 2–5% commission per verified collection, depending on volume. We also earn from material sales and producer-responsibility programmes. Households and individual recyclers never pay.',
   },
   {
     q: 'Can I downgrade my plan?',

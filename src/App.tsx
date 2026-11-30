@@ -38,7 +38,7 @@ function ScrollToTop() {
 }
 
 const routeTitles: Record<string, string> = {
-  '/': 'EcoCycle Hub — Turn Waste Into Wealth & Impact',
+  '/': 'EcoCycle Hub — Turn Waste Into Income',
   '/how-it-works': 'How It Works — EcoCycle Hub',
   '/categories': 'Categories — EcoCycle Hub',
   '/impact': 'Impact — EcoCycle Hub',
@@ -188,8 +188,8 @@ export function SiteFooter() {
         <div className="footer-brand">
           <Logo light />
           <p>
-            Nigeria's leading recycling ecosystem connecting households, businesses, and recycling
-            companies.
+            A recycling platform connecting households, businesses and processors around verified
+            weights and published rates.
           </p>
         </div>
         <div className="footer-col">
@@ -210,8 +210,8 @@ export function SiteFooter() {
         </div>
       </div>
       <div className="container footer-bottom">
-        <span>© 2024 EcoCycle Hub Ltd. All rights reserved.</span>
-        <span>Built for a circular Nigeria · Lagos · Abuja · Port Harcourt</span>
+        <span>© 2026 EcoCycle Hub Ltd. All rights reserved.</span>
+        <span>Built for a circular Nigeria · Lagos · Abuja</span>
       </div>
     </footer>
   );

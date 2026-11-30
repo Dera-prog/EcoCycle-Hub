@@ -98,51 +98,6 @@ export const categoryMap = Object.fromEntries(categories.map((c) => [c.key, c]))
 
 export const formatNaira = (n: number) => `₦${Math.round(n).toLocaleString('en-NG')}`;
 
-export const testimonials = [
-  {
-    quote: 'I earn ₦15,000 monthly just from sorting my household waste. The agents are always on time!',
-    name: 'Amaka Obi',
-    role: 'Homeowner, Lagos',
-    kg: 480,
-    initial: 'A',
-  },
-  {
-    quote: 'Our restaurant cut disposal costs 60%. The business dashboard is excellent.',
-    name: 'Biodun Adeyemi',
-    role: 'Restaurant Owner, Abuja',
-    kg: 2100,
-    initial: 'B',
-  },
-  {
-    quote: 'I split earnings with roommates and made Gold Recycler in 8 months!',
-    name: 'Chidi Nwosu',
-    role: 'Student, Port Harcourt',
-    kg: 920,
-    initial: 'C',
-  },
-  {
-    quote: 'Our office recycles every bottle and paper stack now. Last quarter we earned ₦48,000 instead of paying for disposal.',
-    name: 'Emeka Nnamdi',
-    role: 'Office Manager, Enugu',
-    kg: 1350,
-    initial: 'E',
-  },
-  {
-    quote: 'The school collects bottles and cans every Friday. The pupils love watching the weight add up.',
-    name: 'Fatima Bello',
-    role: 'School Administrator, Kano',
-    kg: 760,
-    initial: 'F',
-  },
-  {
-    quote: 'Metal offcuts that used to sit in our yard go out every week now. Pickups are fast and payouts are accurate.',
-    name: 'Tunde Balogun',
-    role: 'Factory Supervisor, Ibadan',
-    kg: 3400,
-    initial: 'T',
-  },
-];
-
 export const steps = [
   {
     n: '01',
@@ -151,7 +106,7 @@ export const steps = [
     bg: '#E8F5E9',
     title: 'Register an Account',
     text: 'Sign up with your email, phone number, or social account in under 2 minutes. It is completely free.',
-    tip: 'We verify your phone number to ensure account security and help match you with local recycling companies.',
+    tip: 'We verify your phone number with a one-time code to secure your account.',
   },
   {
     n: '02',
@@ -169,7 +124,7 @@ export const steps = [
     bg: '#E8F5E9',
     title: 'Sort & Prepare Your Waste',
     text: 'Sort waste into the correct colour-coded bags. Remove labels, empty liquids, rinse containers.',
-    tip: 'We supply colour-coded recycling bags on request. Blue for plastic, yellow for metal, green for glass, and more.',
+    tip: 'Use the colour codes: blue for plastic, yellow for metal, green for glass, purple for textile, and so on.',
   },
   {
     n: '04',
@@ -177,8 +132,8 @@ export const steps = [
     color: '#7B1FA2',
     bg: '#F3E5F5',
     title: 'Select Category & Weight',
-    text: 'In the app, select your waste type, enter the weight manually or scan with a smart bag.',
-    tip: 'Future support includes Bluetooth-enabled weighing scales and QR-coded smart bags that auto-record weight.',
+    text: 'In the app, select your waste type and enter an estimated weight for the pickup.',
+    tip: 'Planned: Bluetooth-enabled scales and QR-coded bags that record weight automatically.',
   },
   {
     n: '05',
@@ -187,7 +142,7 @@ export const steps = [
     bg: '#FFF8E1',
     title: 'Schedule a Pickup',
     text: 'Choose a collection date, time slot, and pickup address. See estimated earnings instantly.',
-    tip: 'You can schedule same-day pickups (subject to agent availability) or up to 14 days in advance.',
+    tip: 'You can cancel or reschedule from your dashboard before the pickup window.',
   },
   {
     n: '06',
@@ -196,7 +151,7 @@ export const steps = [
     bg: '#FFEBEE',
     title: 'Agent Arrives & Verifies',
     text: 'A verified collection agent arrives, checks waste quality, confirms weight, and signs off.',
-    tip: 'Agents carry certified weighing scales. Any discrepancies are resolved on the spot with photo evidence.',
+    tip: 'The agent weighs the load on a digital scale and records the verified weight against the pickup.',
   },
   {
     n: '07',
@@ -205,7 +160,7 @@ export const steps = [
     bg: '#EFEBE9',
     title: 'Waste Gets Processed',
     text: 'Waste is transported to a partner recycling facility for sorting, processing, and transformation.',
-    tip: 'You can track your waste journey in real time — from collection through processing to finished product.',
+    tip: 'Each pickup moves through a tracked status — scheduled, assigned, en route, arrived, completed — visible in your dashboard.',
   },
   {
     n: '08',
@@ -214,30 +169,34 @@ export const steps = [
     bg: '#E8F5E9',
     title: 'You Get Paid',
     text: 'Earnings land in your EcoCycle wallet. Withdraw to your bank account anytime.',
-    tip: 'Payment frequencies: monthly, quarterly, bi-annually, or annually. Direct bank transfer, zero fees.',
+    tip: 'Earnings move to your available balance when the pickup completes. Withdraw to your Nigerian bank from the wallet, with no withdrawal fee.',
   },
 ];
 
 export const faqs = [
   {
     q: 'Is EcoCycle Hub free to use?',
-    a: 'Yes. Scheduling pickups is completely free for individuals. You keep 100% of your recycling revenue — EcoCycle Hub takes nothing from your earnings.',
+    a: 'Yes. Scheduling pickups is free for individuals. You keep 100% of your recycling revenue — EcoCycle Hub takes nothing from your earnings.',
+  },
+  {
+    q: 'How does EcoCycle Hub make money?',
+    a: 'From selling sorted material to processors, from business collection contracts, and from producer-responsibility programmes. Households never pay, and no fee is deducted from a recycler\'s payout.',
   },
   {
     q: 'How do I know the agent will come?',
-    a: 'Every pickup is assigned to a vetted agent from a partner recycling company. You can track their live location, ETA, and contact details from your dashboard.',
+    a: 'Every pickup is assigned to a verified agent. Your dashboard shows the pickup status and agent details, and support can step in if anything changes.',
   },
   {
     q: 'What if my weight is wrong?',
-    a: 'The agent re-weighs your waste on a certified scale at pickup. If the verified weight differs from your estimate, your earnings update instantly and you receive a receipt.',
+    a: 'The agent re-weighs your waste on a digital scale at pickup. The verified weight sets your earnings, and the amount updates in your wallet.',
   },
   {
     q: 'How soon do I get paid?',
-    a: 'Once the agent verifies and the recycling company confirms the collection, earnings move to your available balance — usually within 24 hours. Withdraw to your bank anytime.',
+    a: 'When the pickup completes, earnings move from pending to available in your wallet. Withdraw to your Nigerian bank whenever you choose; your bank confirms when the transfer arrives.',
   },
   {
     q: 'Can I cancel a scheduled pickup?',
-    a: 'Yes. You can cancel or reschedule up to 2 hours before the pickup window with no penalty from your dashboard.',
+    a: 'Yes. You can cancel or reschedule from your dashboard before the pickup window.',
   },
 ];
 
@@ -247,7 +206,6 @@ export const products = [
     badge: 'Recycled PET',
     price: 3500,
     kg: 5,
-    units: '12,400',
     filter: 'Plastic',
     image: '/images/plastic-lumber.jpg',
   },
@@ -256,7 +214,6 @@ export const products = [
     badge: 'Recycled Plastic',
     price: 1200,
     kg: 8,
-    units: '8,600',
     filter: 'Plastic',
     image: '/images/building-bricks.jpg',
   },
@@ -265,7 +222,6 @@ export const products = [
     badge: 'Mixed Plastic',
     price: 14000,
     kg: 12,
-    units: '5,200',
     filter: 'Mixed',
     image: '/images/school-desks.jpg',
   },
@@ -274,7 +230,6 @@ export const products = [
     badge: 'Recycled HDPE',
     price: 800,
     kg: 2,
-    units: '22,100',
     filter: 'Plastic',
     image: '/images/flower-pots.jpg',
   },
@@ -283,7 +238,6 @@ export const products = [
     badge: 'Mixed Plastic',
     price: 6000,
     kg: 15,
-    units: '3,400',
     filter: 'Metal',
     image: '/images/roofing-sheets.jpg',
   },
@@ -292,59 +246,9 @@ export const products = [
     badge: 'Recycled PET',
     price: 2200,
     kg: 3,
-    units: '9,800',
     filter: 'Mixed',
     image: '/images/clothing-fibers.jpg',
   },
-];
-
-export const impactStats = [
-  { value: '18,400', label: 'Trees Saved' },
-  { value: '940T', label: 'CO₂ Reduced' },
-  { value: '12M L', label: 'Water Saved' },
-  { value: '2,400T', label: 'Landfill Diverted' },
-];
-
-export const impactCards = [
-  {
-    icon: 'trees',
-    title: '18,400 Trees',
-    subtitle: 'Equivalent Trees Saved',
-    text: 'Each tonne of recycled paper saves approximately 17 trees. Our users have recycled enough paper to protect an entire forest.',
-    color: '#2E7D32',
-    bg: '#E8F5E9',
-  },
-  {
-    icon: 'wind',
-    title: '940 Tonnes',
-    subtitle: 'CO₂ Emissions Reduced',
-    text: 'Recycling reduces the need for raw material extraction and manufacturing — both major sources of greenhouse gases.',
-    color: '#1565C0',
-    bg: '#E3F2FD',
-  },
-  {
-    icon: 'droplet',
-    title: '12M Litres',
-    subtitle: 'Water Conserved',
-    text: 'Manufacturing from recycled materials uses up to 80% less water than virgin material processing.',
-    color: '#0288D1',
-    bg: '#E1F5FE',
-  },
-  {
-    icon: 'zap',
-    title: '8.4M kWh',
-    subtitle: 'Energy Saved',
-    text: 'Recycling aluminium uses 95% less energy than mining and refining new aluminium from bauxite ore.',
-    color: '#E08A00',
-    bg: '#FFF8E1',
-  },
-];
-
-export const categoryImpact = [
-  { key: 'plastic' as CategoryKey, amount: '1020t collected', text: 'Keeps 1M+ plastic items out of oceans and landfills', pct: 100 },
-  { key: 'metal' as CategoryKey, amount: '680t collected', text: 'Saves 2,040 MWh of energy — enough to power 190 homes for a year', pct: 67 },
-  { key: 'paper' as CategoryKey, amount: '432t collected', text: 'Preserves over 7,344 trees and saves millions of litres of water', pct: 42 },
-  { key: 'electronic' as CategoryKey, amount: '58t collected', text: 'Prevents toxic metals (lead, mercury) from contaminating groundwater', pct: 14 },
 ];
 
 export const plans = [

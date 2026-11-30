@@ -261,9 +261,9 @@ export default function Dashboard() {
           </ol>
         </section>
 
-        <section className="card starter-rates" aria-label="Today's rates">
+        <section className="card starter-rates" aria-label="Published rates">
           <header>
-            <h2>What you can earn today</h2>
+            <h2>What you can earn</h2>
             <Link to="/categories">
               All 8 categories <ArrowRight size={14} />
             </Link>

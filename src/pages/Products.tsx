@@ -22,8 +22,9 @@ export default function Products() {
       <section className="page-hero products-hero">
         <h1>From Waste to Useful Products</h1>
         <p>
-          See what recycling companies make from materials you contribute. Every product closes the
-          loop on a circular economy.
+          See what recycling companies can make from materials you contribute. These are
+          illustrative products, not sales figures — every one closes the loop on a circular
+          economy.
         </p>
         <div className="filter-row" role="group" aria-label="Filter products">
           {filters.map((f) => (
@@ -54,9 +55,9 @@ export default function Products() {
                   <h2>{p.name}</h2>
                   <div className="product-meta">
                     <span>
-                      <Leaf size={14} /> {p.kg} kg saved
+                      <Leaf size={14} /> ~{p.kg} kg recycled input
                     </span>
-                    <span>{p.units} units made</span>
+                    <span>Illustrative</span>
                   </div>
                 </div>
               </article>
