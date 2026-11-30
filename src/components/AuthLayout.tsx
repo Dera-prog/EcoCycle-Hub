@@ -6,17 +6,16 @@ import {
   Leaf,
   ShieldCheck,
   Sparkles,
-  Star,
   TrendingUp,
   Wallet,
 } from 'lucide-react';
 import { Logo } from './ui';
-import { categories, testimonials } from '../data';
+import { categories } from '../data';
 
 const proofPoints = [
   { icon: Leaf, text: '8 recyclable categories paid by the kilo' },
-  { icon: TrendingUp, text: 'Free doorstep pickups in Lagos, Abuja & PH' },
-  { icon: Wallet, text: 'Withdraw to any Nigerian bank, zero fees' },
+  { icon: TrendingUp, text: 'Free doorstep pickups in Lagos & Abuja' },
+  { icon: Wallet, text: 'Withdraw to any Nigerian bank, no payout fees' },
 ];
 
 export default function AuthLayout({
@@ -35,7 +34,6 @@ export default function AuthLayout({
   children: ReactNode;
 }) {
   const navigate = useNavigate();
-  const quote = testimonials[0];
   const rates = categories.filter((c) => ['plastic', 'metal', 'electronic', 'paper'].includes(c.key));
 
   return (
@@ -66,7 +64,7 @@ export default function AuthLayout({
             </h2>
             <p>
               {mode === 'signup'
-                ? 'Join 84,000+ Nigerians turning everyday plastic, paper and metal into real money — collected free, weighed fairly, paid instantly.'
+                ? 'Turn everyday plastic, paper and metal into money — collected at the door, weighed in front of you, paid to your wallet.'
                 : 'Sign in to track today’s pickup, watch your balance grow, and keep your eco impact climbing.'}
             </p>
 
@@ -82,25 +80,21 @@ export default function AuthLayout({
             </ul>
 
             <figure className="auth-quote">
-              <div className="auth-quote-stars" aria-hidden="true">
-                {[0, 1, 2, 3, 4].map((i) => (
-                  <Star key={i} size={13} fill="currentColor" />
-                ))}
-              </div>
-              <blockquote>“{quote.quote}”</blockquote>
+              <span className="auth-fact-label">Why this matters</span>
+              <blockquote>
+                “Drains frequently become clogged with plastic waste, causing recurrent flooding.”
+              </blockquote>
               <figcaption>
-                <span className="auth-quote-avatar">{quote.initial}</span>
                 <span>
-                  <strong>{quote.name}</strong>
-                  <em>{quote.role}</em>
+                  <strong>World Bank, 2024</strong>
+                  <em>Improving Solid Waste and Plastics Management in Lagos State</em>
                 </span>
-                <span className="auth-quote-kg">{quote.kg.toLocaleString('en-NG')} kg</span>
               </figcaption>
             </figure>
           </div>
 
-          <div className="auth-rates" aria-label="Today's recycling rates">
-            <span className="auth-rates-label">Today’s rates</span>
+          <div className="auth-rates" aria-label="Published recycling rates">
+            <span className="auth-rates-label">Published rates</span>
             <div className="auth-rates-grid">
               {rates.map((c) => (
                 <div key={c.key}>
@@ -143,7 +137,7 @@ export default function AuthLayout({
         </div>
 
         <p className="auth-foot">
-          <ShieldCheck size={13} /> Bank-grade security · Free to join · Cancel anytime
+          <ShieldCheck size={13} /> Secure sign-in · Free to join · No payout fees
         </p>
       </main>
     </div>

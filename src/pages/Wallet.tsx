@@ -423,7 +423,7 @@ export default function Wallet() {
               </div>
               <div>
                 <dt>Arrival</dt>
-                <dd>{apiMode ? 'When your bank confirms' : 'Within 24 hours'}</dd>
+                <dd>{apiMode ? 'When your bank confirms' : 'On bank confirmation'}</dd>
               </div>
             </dl>
             {withdrawError && (
@@ -443,7 +443,7 @@ export default function Wallet() {
             <p>
               {apiMode
                 ? `Your withdrawal to ${bank.name} •••• ${bank.last4} is queued. We'll notify you when your bank confirms the payment.`
-                : `Your withdrawal to ${bank.name} •••• ${bank.last4} has been initiated and should arrive within 24 hours.`}
+                : `Your withdrawal to ${bank.name} •••• ${bank.last4} has been initiated. Your bank will confirm when it arrives.`}
             </p>
           </div>
         )}
