@@ -2,7 +2,7 @@
 
 **Turn waste into wealth & impact.** A Nigeria-focused recycling platform demo where households, businesses, schools and factories book doorstep pickups of recyclable waste — plastic, paper, metal, glass, organic, construction, textile and electronic — and get paid by weight straight to their bank. Pickup agents are tracked live, and a dashboard shows earnings, collection history, impact, and withdrawable balance.
 
-**Live demo:** https://ecocycle-hub.vercel.app
+**Live demo:** https://ecocycle-hub.vercel.app · **GitHub Pages mirror:** https://dera-prog.github.io/EcoCycle-Hub/
 
 ## Screenshots
 
@@ -37,11 +37,11 @@ A complete, clickable product — marketing site plus the full consumer app. The
 
 ### Marketing site
 
-- **Home** — hero with live phone mockup, stats, 8-step "how it works", earnings calculator, categories preview, impact numbers, recycled products, pricing, and six customer testimonials
+- **Home** — problem-led hero with phone mockup, World Bank–sourced statistics, earnings calculator, categories preview, recycled products, pricing, and an honest "working today vs next" section
 - **Five dedicated pages behind the "Everything You Need" cards**, each with its own route, page title, sticky section switcher (mobile/tablet), and cross-links to sibling pages:
   - `/how-it-works` — the full pickup-to-payout journey
   - `/categories` — 8 waste categories with per-kg rates and detail view
-  - `/impact` — platform-wide environmental and social impact
+  - `/impact` — the sourced problem, the cost of flooding, and measurement methodology
   - `/products` — what recycled waste becomes
   - `/pricing` — plans for individuals and businesses
 
