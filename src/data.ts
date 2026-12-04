@@ -200,6 +200,8 @@ export const faqs = [
   },
 ];
 
+export const assetUrl = (file: string) => `${import.meta.env.BASE_URL}images/${file}`;
+
 export const products = [
   {
     name: 'Plastic Lumber',
@@ -207,7 +209,7 @@ export const products = [
     price: 3500,
     kg: 5,
     filter: 'Plastic',
-    image: '/images/plastic-lumber.jpg',
+    image: assetUrl('plastic-lumber.jpg'),
   },
   {
     name: 'Building Bricks',
@@ -215,7 +217,7 @@ export const products = [
     price: 1200,
     kg: 8,
     filter: 'Plastic',
-    image: '/images/building-bricks.jpg',
+    image: assetUrl('building-bricks.jpg'),
   },
   {
     name: 'School Desks',
@@ -223,7 +225,7 @@ export const products = [
     price: 14000,
     kg: 12,
     filter: 'Mixed',
-    image: '/images/school-desks.jpg',
+    image: assetUrl('school-desks.jpg'),
   },
   {
     name: 'Flower Pots',
@@ -231,7 +233,7 @@ export const products = [
     price: 800,
     kg: 2,
     filter: 'Plastic',
-    image: '/images/flower-pots.jpg',
+    image: assetUrl('flower-pots.jpg'),
   },
   {
     name: 'Roofing Sheets',
@@ -239,7 +241,7 @@ export const products = [
     price: 6000,
     kg: 15,
     filter: 'Metal',
-    image: '/images/roofing-sheets.jpg',
+    image: assetUrl('roofing-sheets.jpg'),
   },
   {
     name: 'Clothing Fibers',
@@ -247,7 +249,7 @@ export const products = [
     price: 2200,
     kg: 3,
     filter: 'Mixed',
-    image: '/images/clothing-fibers.jpg',
+    image: assetUrl('clothing-fibers.jpg'),
   },
 ];
 

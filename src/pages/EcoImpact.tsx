@@ -1,13 +1,13 @@
 import { Check, Droplets, Leaf, Sprout, Trophy, Wind, Zap } from 'lucide-react';
 import DashHeader from '../components/DashHeader';
 import { useApp } from '../store';
-import { milestones } from '../data';
+import { assetUrl, milestones } from '../data';
 
 const madeFromWaste = [
-  { name: 'Plastic Lumber', kg: 5, image: '/images/plastic-lumber.jpg' },
-  { name: 'Building Bricks', kg: 8, image: '/images/building-bricks.jpg' },
-  { name: 'School Desks', kg: 12, image: '/images/school-desks.jpg' },
-  { name: 'Flower Pots', kg: 2, image: '/images/flower-pots.jpg' },
+  { name: 'Plastic Lumber', kg: 5, image: assetUrl('plastic-lumber.jpg') },
+  { name: 'Building Bricks', kg: 8, image: assetUrl('building-bricks.jpg') },
+  { name: 'School Desks', kg: 12, image: assetUrl('school-desks.jpg') },
+  { name: 'Flower Pots', kg: 2, image: assetUrl('flower-pots.jpg') },
 ];
 
 export default function EcoImpact() {
